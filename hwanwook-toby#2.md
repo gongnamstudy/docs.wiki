@@ -20,7 +20,7 @@
       * RunWith(Suite.class) and @SuiteClass(TestClass1.class, ...)
     * Suite 클래스를 실행하면 이 클래스에 포함된 모든 테스트가 실행됨
     * Example 
-      ```
+      ```java
       import org.junit.runner.RunWith;
       import org.junit.runners.Suite;
  
@@ -44,7 +44,7 @@
     * @FixmethodOrder(MethodSorters.JVM) : JVM에 의해 리턴되는 순서에 따라 테스트가 실행되게 냅둔다. (실행할 때 마다 순서 달라짐)
     * @FixmethodOrder(MethodSorters.NAME_ASCENDING) : 이름순으로 메소드를 정렬하여 실행
     * Example
-      ```
+      ```java
       import org.junit.FixMethodOrder;
       import org.junit.Test;
       import org.junit.runners.MethodSorters;
@@ -69,11 +69,11 @@
   * **Exception Testing**
     * 코드가 정상적으로 실행되는지를 테스트하는 것도 중요하지만, 코드가 어떤 상황에서 어떤 예외를 발생시키는지에 대해 정확히 파악하는 것도 중요함
     * 예를 들어, 아래 코드는 IndexOutOfBoundsException 예외를 발생시킨다.
-      ```
+      ```java
       new ArrayList<Object>().get(0);
       ``` 
       그렇다면 다음과 같은 테스트 코드를 작성해볼 수 있다
-      ```
+      ```java
       @Test(expected = IndexOutOfBoundsException.class)
       public void empty() {
            new ArrayList<Object>().get(0);
@@ -81,14 +81,14 @@
       ```
   * **Matchers and assertThat**
     * Joe Walnes 라는 사람이 asserThat 이라는 이름의 메소드를 고안했는데, 문법은 대략 아래와 같다
-      ```
+      ```java
       assertThat(x, is(3));
       assertThat(x, is(not(4)));
       assertThat(responseString, either(containsString("color")).or(containsString("colour")));
       assertThat(myList, hasItem("3"));
       ```
       더 일반적으로 표현하면,
-      ```
+      ```java
       assertThat([value], [matcher statement]);
       ```
     * 이런 assertion 문법의 장점
@@ -97,7 +97,7 @@
       * 응용하기 좋음
         * matcher 문들은 부정( not(s) ), 결합( either(s).or(t) ), 콜렉션에 맵핑 ( each(s) )등을 사용할 수 있음
       * 테스트가 실패했을 때 매세지가 더 읽기 좋음
-        ```
+        ```java
         assertTrue(responseString.contains("color") || responseString.contains("colour"));
         // ==> failure message:
         // java.lang.AssertionError:
@@ -116,7 +116,7 @@
   * **Timeout for Tests**
     * 너무 실행이 오래걸리는 테스트의 경우 자동으로 fail 처리할 수 있다. 이 기능을 구현하는데는 두가지 방법이 있음
     * @Test 어노테이션에 Timeout 파라미터 삽입
-      ```
+      ```java
       @Test(timeout=1000)
       public void testWithTimeout() {
       ...
@@ -124,7 +124,7 @@
       ```
     * Timeout Rule
       * 클래스 내에 모든 테스트에 같은 타임아웃을 적용하고 싶을 때 Timeout Rule을 적용해볼 수 있다
-        ```
+        ```java
         import org.junit.Rule;
         import org.junit.Test;
         import org.junit.rules.Timeout;
@@ -153,7 +153,7 @@
     * 커스텀 runner인 Parameterized를 사용하여 같은 테스트를 여러 파라미터 값들로 여러번 실행할 수 있다
     * Parameterized 테스트 클래스를 실행하면 인스턴스들에 테스트 메소드와 테스트 데이터 값들이 생성된다
     * 피보나치 수열을 예로들면,
-      ```
+      ```java
       import static org.junit.Assert.assertEquals;
  
       import java.util.Arrays;
@@ -207,7 +207,7 @@
   * **Rules**
     * Rules 를 사용하면 테스트 클래스내에 메소들의 기능을 재정의하거나 유연하게 추가할 수 있게됨
     * Example
-      ```
+      ```java
       public class DigitalAssetManagerTest {
         @Rule
         public final TemporaryFolder tempFolder = new TemporaryFolder();
