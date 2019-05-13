@@ -1,24 +1,11 @@
 ## 토비의 스프링
-### 1장
+### Hwanwook
 [Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-### 2장
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-### 3장
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-### 4장
+### {Your Name}
 [Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
 
 [Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-### 5장
+### {Your Name}
 [Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
 
 [Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-### 6장
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-
