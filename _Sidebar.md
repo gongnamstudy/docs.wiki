@@ -1,6 +1,6 @@
 ## 토비의 스프링
 ### Hwanwook
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
+[Chapter 1](https://github.com/gongnamstudy/docs/wiki/hwanwook-toby%231)
 ### {Your Name}
 [Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
 
