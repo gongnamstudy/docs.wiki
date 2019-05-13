@@ -11,7 +11,7 @@ Application 클래스와 Document 클래스를 제공하는 프레임워크가 �
 
 추상 클래스인 Application은 문서를 열고 읽는 알고리즘인 OpenDocument()를 정의한다.
 ![1](https://user-images.githubusercontent.com/47546079/57598138-fce13680-758c-11e9-8d3c-325ac475074c.png)
-```
+```cpp
 void Application::OpenDocument (const char* name) {
     if (!CanOpenDocument(name)) {
         // cannot handle this document
@@ -73,7 +73,7 @@ ConcreteClass는 알고리즘의 변하지 않는 순서를 구현하기 위해 
 템플릿 메소드에서 어떤 연산을 훅으로 할 지(오버라이드 할 수 도 있는), 어떤 연산을 추상화된 연산(반드시 오버라이드 해야하는)으로 정의할 지 정하는 것은 중요하다. 추상 클래스를 효과적으로 재사용하기 위해서, 하위클래스 작성자는 어떤 연산이 오버라이딩을 위해 설계되었는지를 반드시 이해하여야 한다.
 
 하위 클래스는 오버라이딩을 통해 부모 클래스의 연산을 확장할 수 있다:
-```
+```cpp
 void DerivedClass::Operation () { 
 	ParentClass::Operation (); 
 	// DerivedClass extends behavior 
@@ -81,19 +81,19 @@ void DerivedClass::Operation () {
 ```
 
 불행하게도 상속된 연산을 호출해야하는 사실을 깜빡하기 쉽다. 그래서 그러한 연산들을 템플릿 메소드로 넣고 부모 클래스가 이 연산들을 하위 클래스에서 어떻게 확장해야할 지를 제어하도록 한다. 즉, 아이디어는 부모 클래스 내에 템플릿 메소드로부터 훅 메소드를 호출하는 것이다. 그러고나면 하위클래스들은 이 훅 메소드를 다음과 같이 오버라이드 할 수 있다:
-```
+```cpp
 void ParentClass::Operation () { 
 	// ParentClasss behavior 
 	HookOperation(); 
 }
 ```
 훅 메소드(HookOperation)은 부모 클래스에서 아무동작도 하지않는다:
-```
+```cpp
 void ParentClass::HookOperaetion () { }
 ```
 
 하위클래스는 동작을 확장하기 위해 훅 메소드(HookOperation)를 오버라이드한다:
-```
+```cpp
 void DerivedClass::HookOperation () { 
 	// derived class extension 
 }
