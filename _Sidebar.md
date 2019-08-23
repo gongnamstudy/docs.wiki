@@ -11,14 +11,3 @@
 [Chapter 5](https://github.com/gongnamstudy/docs/wiki/hwanwook-toby%235)
 
 [Chapter 6](https://github.com/gongnamstudy/docs/wiki/hwanwook-toby%236)
-### {Your Name}
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-### {Your Name}
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-
-[Test Page](https://github.com/gongnamstudy/docs/wiki/Test-page)
-
-***
-## Pro Spring Boot 2
